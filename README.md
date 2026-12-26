@@ -37,3 +37,4 @@ Publicação automática e testes automatizados
 ## Contato
 
 <a href="https://www.instagram.com/artxzs_"><img src="https://img.shields.io/badge/Instagram-%40artxzs__-ff5a3c?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram: @artxzs_" /></a>
+<a href="mailto:contato.haksxo@gmail.com"><img src="https://img.shields.io/badge/E--mail-contato.haksxo%40gmail.com-3415ff?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail: contato.haksxo@gmail.com" /></a>
