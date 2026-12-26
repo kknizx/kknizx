@@ -20,7 +20,7 @@ APIs, login com verificação em duas etapas, permissões por cargo, avisos no c
 
 <img src="https://skillicons.dev/icons?i=git,github,vercel,npm,vscode" alt="Git, GitHub, Vercel, npm e VS Code" />
 
-Publicação automática, testes automatizados e desenvolvimento com apoio de IA
+Publicação automática e testes automatizados
 
 ## Projetos
 
