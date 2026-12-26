@@ -6,15 +6,21 @@
 
 **Telas**
 
-<img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS e JavaScript" />
+<img src="https://skillicons.dev/icons?i=html,css,js,svg" alt="HTML, CSS, JavaScript e SVG" />
+
+Animação 3D com WebGL, telas para celular e computador, modo escuro, acessibilidade e aplicativo instalável (PWA)
 
 **Servidor e banco**
 
 <img src="https://skillicons.dev/icons?i=nodejs,postgres,sqlite" alt="Node.js, PostgreSQL e SQLite" />
 
+APIs, login com verificação em duas etapas, permissões por cargo, avisos no celular (Web Push) e banco Neon
+
 **Ferramentas**
 
-<img src="https://skillicons.dev/icons?i=git,github,vercel" alt="Git, GitHub e Vercel" />
+<img src="https://skillicons.dev/icons?i=git,github,vercel,npm,vscode" alt="Git, GitHub, Vercel, npm e VS Code" />
+
+Publicação automática, testes automatizados e desenvolvimento com apoio de IA
 
 ## Projetos
 
